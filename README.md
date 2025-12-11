@@ -8,3 +8,8 @@
 <p>Projeto pratico para treinar habilidades em JavaScript</p>
 <br/>
 <p>algumas imagens a baixo:</p>
+<br/>
+<img src="https://github.com/user-attachments/assets/4ff546a3-bd54-4860-94a7-b72641f820c3" alt="mercado-livre" />
+<br/>
+<br/>
+<img src="https://github.com/user-attachments/assets/4be717c1-bd89-437a-b4be-d67637e47828" alt="mercado-livre" />
