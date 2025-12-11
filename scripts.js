@@ -92,7 +92,7 @@ const creatProducts = (item) => {
         <div class="products">
             <img src="${item.image}" alt="${item.title}">
             <h2>${item.title}</h2>
-            <p>${item.price}</p>
+            <p>${formattedPrice(item.price)}</p>
             <span>${item.discount}% OFF</span>
         </div>
     `
@@ -115,6 +115,14 @@ const searchProducts = () => {
 
 //includes -> smartphone eu digitei smart -> true
 //         -> smartphone eu digitei note -> false
+
+const formattedPrice = (price) => {
+
+    return new Intl.NumberFormat('pt-BR', {
+        style: 'currency',
+        currency: 'BRL'
+    }).format(price);
+}
 
 document.addEventListener("DOMContentLoaded", () => {
     renderProducts(products)
